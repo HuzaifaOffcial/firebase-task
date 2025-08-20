@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1067142047788",
+    "firebase_url": "https://fir-task-d8a26-default-rtdb.firebaseio.com",
+    "project_id": "fir-task-d8a26",
+    "storage_bucket": "fir-task-d8a26.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1067142047788:android:e6aef63061382a0ab80989",
+        "android_client_info": {
+          "package_name": "com.example.firebase_task"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDH1Y5hEj98i4n9dC_XCdQTpBDzOpW5Uw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
